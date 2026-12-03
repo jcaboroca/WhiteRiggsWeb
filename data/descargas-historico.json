@@ -421,6 +421,16 @@
         "ES",
         "US"
       ]
+    },
+    "DAILY:2026-12-02": {
+      "apps": {
+        "WhiteRiggs.Curiosity": 1,
+        "com.whiteriggs.GetMeOut": 1
+      },
+      "paises": [
+        "ES",
+        "QA"
+      ]
     }
   }
 }
