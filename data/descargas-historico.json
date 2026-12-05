@@ -435,6 +435,16 @@
     "DAILY:2026-12-03": {
       "apps": {},
       "paises": []
+    },
+    "DAILY:2026-12-04": {
+      "apps": {
+        "com.whiteriggs.GetMeOut": 1,
+        "WhiteRiggs.Curiosity": 1
+      },
+      "paises": [
+        "AE",
+        "MX"
+      ]
     }
   }
 }
